@@ -1043,7 +1043,14 @@ Arquivo:
 dashboards/powerbi/Customer-Churn-Analytics-V1.1.pbix
 ```
 
-O dashboard possui quatro páginas.
+O dashboard possui quatro páginas na versão documentada abaixo.
+
+### Evolução financeira do Power BI — pré-homologação
+
+A evolução local acrescenta análise de exposição financeira e simulação de campanhas de retenção. A documentação técnica e executiva, o protocolo de homologação e o roteiro de portfólio estão reunidos em [Pré-fechamento das etapas 8, 9 e 10](dashboards/powerbi/docs/pre-fechamento-etapas-8-10.md).
+
+**Estado:** pré-homologação. A auditoria DAX recebeu 40 de 69 cenários (1.200 de 2.070 resultados); as etapas 5–7 e o aceite final permanecem pendentes. Os resultados financeiros são simulados, não ganhos realizados. As capturas e o PBIX desta versão do repositório não foram substituídos.
+
 
 ---
 
